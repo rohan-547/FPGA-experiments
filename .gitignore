@@ -1,0 +1,14 @@
+myenv/
+.venv/
+__pycache__/
+*.pyc
+sim_build/
+results.xml
+obj_dir/
+*.vcd
+*.fst
+*.jou
+*.log
+.Xil/
+build/
+synth/build/
