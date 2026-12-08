@@ -7,6 +7,6 @@ module hello_adder #(parameter int W = 8) (
 );
   always_ff @(posedge clk) begin
     if (rst) sum <= '0;
-    else     sum <= a - b;
+    else     sum <= a + b;
   end
 endmodule
