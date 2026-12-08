@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1796735487" />
+    <testcase name="adder_random" classname="test_hello_adder" file="/home/rb547/Desktop/FPGA-experiments/tb/test_hello_adder.py" lineno="7" time="0.03564310073852539" sim_time_ns="2015.001" ratio_time="56532.70782421169" />
+  </testsuite>
+</testsuites>
