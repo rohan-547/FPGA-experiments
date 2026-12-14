@@ -2,8 +2,8 @@ myenv/
 .venv/
 __pycache__/
 *.pyc
-sim_build/
-results.xml
+sim_build*/
+results*.xml
 obj_dir/
 *.vcd
 *.fst

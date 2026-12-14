@@ -1,7 +1,9 @@
 SIM ?= icarus
 TOPLEVEL_LANG ?= verilog
 VERILOG_SOURCES = $(sort $(wildcard $(CURDIR)/../rtl/*.sv))
-COMPILE_ARGS += -g2012
+ifeq ($(SIM),icarus)
+  COMPILE_ARGS += -g2012
+endif
 
 TOPLEVEL ?= hello_adder
 MODULE ?= test_hello_adder
